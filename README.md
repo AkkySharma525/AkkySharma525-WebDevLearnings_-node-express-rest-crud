@@ -39,19 +39,19 @@ REST_CLASS/
 
 ## ⚙️ Installation & Setup
 
-# Clone the repository
+### Clone the repository
 git clone https://github.com/AkkySharma525/WebDevLearnings-node-express-rest-crud.git
 
-# Navigate to the project folder
+### Navigate to the project folder
 cd REST_CLASS
 
-# Install dependencies
+### Install dependencies
 npm install
 
-# Start the server with nodemon
+### Start the server with nodemon
 nodemon index.js
 
-# Open in browser
+### Open in browser
 http://localhost:8080/posts
 
 ---
